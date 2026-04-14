@@ -1,6 +1,6 @@
 import type { Product } from "../lib/types";
 
-const API_BASE_URL = import.meta.env.VITE_API_URL;
+const API_BASE_URL = "https://ps5-storerk-backend.onrender.com/api";
 const FALLBACK_PRODUCT_IMAGE =
   "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=1400&q=80";
 const USER_STORAGE_KEY = "ps5User";
